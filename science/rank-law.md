@@ -126,7 +126,7 @@ H(X_{j+1}|\bar R)-H(X_j|\bar R)
 =I(B_j:X_{j+1}|\bar R).
 ```
 
-[Winter's conditional-entropy continuity bound](https://arxiv.org/abs/1507.07775) applies to the digit register, whose dimension is $`2^r`$. In the product state the conditional digit entropy is $`r`$. The increase is at most $`2r\delta_j+(1+\delta_j)h_2(\delta_j/(1+\delta_j))`$, where $`h_2`$ is binary entropy. Choose $`J=\lfloor\log_2(c/\varepsilon)\rfloor`$ with $`c`$ small enough. By $`\delta_j=O_{H,U}(2^{j-J})`$ and $`h_2(x)=O(x\log(1/x))`$ for small $`x`$, the sum of these entropy bounds over $`0\le j<J`$ is bounded independently of $`\varepsilon`$.
+[Winter's conditional-entropy continuity bound](https://arxiv.org/abs/1507.07775) applies to the digit register, whose dimension is $`2^r`$. In the product state the conditional digit entropy is $`r`$. The increase is at most $`2r\delta_j+(1+\delta_j)h_2(\delta_j/(1+\delta_j))`$, where $`h_2`$ is binary entropy. Choose $`J=\lfloor\log_2(c/\varepsilon)\rfloor`$ with $`c`$ small enough. By $`\delta_j=O_{H,U}(2^{j-J})`$ and $`h_2(x)=O(x\log(1/x))`$ for small $`x`$, the sum of these entropy bounds over $`0\le j\lt J`$ is bounded independently of $`\varepsilon`$.
 
 After the $`J`$ steps, the distribution is the uniform average of $`N=2^{rJ}`$ distinct translates. Each final block at label $`n`$ is a sum of $`N`$ distinct positive blocks $`P_{n-t}`$ divided by $`N`$, so it is bounded above by $`\rho_{\bar R}/N`$. Consequently
 

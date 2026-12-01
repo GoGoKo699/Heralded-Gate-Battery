@@ -28,7 +28,7 @@ M_T=P_T-U^\dagger Q_T U\succeq0.
 
 A mixed input battery can be purified with an untouched reference of zero Hamiltonian. The same argument includes this purification in the common successful vector, yielding the scalar condition with $p_n=\mathrm{Tr}(\Pi_n\beta)$. Thus all finite mixed batteries obey the condition. The [coherence converse](rank-law.md) also resolves the purification coordinates to keep their correlations.
 
-For initially definite-energy independent auxiliary systems, subtract the known initial auxiliary energy when defining total resource charge. A diagonal matrix element of $M_T\succeq0$ gives an especially useful support implication:
+For initially definite-energy independent auxiliary systems, subtract the known initial auxiliary energy when defining total resource charge. A diagonal matrix element of $M_T\succeq0$ restricts which outgoing charges can have positive probability.
 
 ```math
 q_n>0\ \text{and}\ U_{ji}\ne0
