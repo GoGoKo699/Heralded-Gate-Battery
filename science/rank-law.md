@@ -3,7 +3,7 @@
 For a fixed finite-dimensional system Hamiltonian $`H`$ and a fixed unitary $`U`$, write $`H|i\rangle=h_i|i\rangle`$. The active energy shifts and their rational rank are
 
 ```math
-\mathcal D=\{h_j-h_i:U_{ji}\ne0\},\qquad
+\mathcal D=\{h_j-h_i:U_{ji}\ne0\},\qquad{}
 r=\dim_{\mathbb Q}\mathrm{span}_{\mathbb Q}\mathcal D.
 ```
 
@@ -52,7 +52,7 @@ M_T=\mathrm{diag}_i(p_{T-h_i})-
 Since $`\sum_n p_n=1`$ and $`\sum_n q_n=s`$,
 
 ```math
-\sum_T\mathrm{Tr}M_T=d_S(1-s),\qquad d_S=\dim\mathcal H_S.
+\sum_T\mathrm{Tr}M_T=d_S(1-s),\qquad{} d_S=\dim\mathcal H_S.
 ```
 
 Each scalar entry of $`UM_T`$ is bounded in absolute value by $`\mathrm{Tr}M_T`$. For $`U_{ji}\ne0`$ the entry $`(j,i)`$ is $`U_{ji}(p_{T-h_i}-q_{T-h_j})`$. Defining $`(\tau_d q)_n=q_{n-d}`$ gives
@@ -79,7 +79,7 @@ Purify the initial battery by a register $`R`$ with zero Hamiltonian and let the
 Use the conjugate Hilbert space $`\bar R`$ to form the linear maps
 
 ```math
-B_n|\bar v\rangle=(I\otimes\langle v|)|\beta_n\rangle,\qquad
+B_n|\bar v\rangle=(I\otimes\langle v|)|\beta_n\rangle,\qquad{}
 G_n|\bar v\rangle=(I\otimes\langle v|)|\gamma_n\rangle.
 ```
 
@@ -114,7 +114,7 @@ Purity inside each projected sector gives $`S(\Delta_{H_B}\beta)=H(X\bar R)`$, a
 Starting at $`X_0=X`$, add independent uniformly random binary digits $`b_{j,a}`$ through
 
 ```math
-X_{j+1}=X_j+2^j\sum_{a=1}^r b_{j,a}g_a,qquad 0\le j<J.
+X_{j+1}=X_j+2^j\sum_{a=1}^r b_{j,a}g_a,qquad 0\le j\lt J.
 ```
 
 Let $`B_j`$ denote all $`r`$ digits at scale $`j`$. Earlier averaging commutes with translations and preserves the trace-norm translation bounds. The joint state on $`B_j X_{j+1}\bar R`$ is within trace distance $`\delta_j\le Kr\varepsilon 2^j/2`$ of the product of uniform $`B_j`$ with the unshifted state on $`X_j\bar R`$. This follows by averaging the trace-norm bounds for each digit value. Energy labels can be embedded into the union of the two finite label sets for this comparison.
@@ -132,7 +132,7 @@ After the $`J`$ steps, the distribution is the uniform average of $`N=2^{rJ}`$ d
 
 ```math
 \rho_{X_J\bar R}\preceq I_{X_J}\otimes\rho_{\bar R}/N,
-\qquad H(X_J|\bar R)\ge\log_2 N.
+\qquad{} H(X_J|\bar R)\ge\log_2 N.
 ```
 
 The entropy inequality follows by operator monotonicity of the logarithm, with restriction to the support of $`\rho_{\bar R}`$ and a limit for zero eigenvalues. Subtracting the bounded entropy increase yields $`H(X|\bar R)\ge r\log_2(1/\varepsilon)-O_{H,U}(1)`$ for the original mixed battery.

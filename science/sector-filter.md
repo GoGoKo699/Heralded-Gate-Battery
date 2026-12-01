@@ -10,13 +10,13 @@ Because the reduced success map is proportional to a unitary channel, its Choi o
 
 ```math
 K\bigl(|\psi\rangle|\beta\rangle\bigr)=U|\psi\rangle|\eta\rangle,
-\qquad \langle\eta|\eta\rangle=s .
+\qquad{} \langle\eta|\eta\rangle=s .
 ```
 
 Let $q_n$ be the squared norm of the component of $|\eta\rangle$ at battery energy $n$. For any total energy $T$, define diagonal matrices indexed by the system energy eigenbasis,
 
 ```math
-P_T=\mathrm{diag}_i(p_{T-h_i}),\qquad
+P_T=\mathrm{diag}_i(p_{T-h_i}),\qquad{}
 Q_T=\mathrm{diag}_i(q_{T-h_i}).
 ```
 
@@ -32,7 +32,7 @@ For initially definite-energy independent auxiliary systems, subtract the known 
 
 ```math
 q_n>0\ \text{and}\ U_{ji}\ne0
-\quad\Longrightarrow\quad p_{n+h_j-h_i}>0 .
+\quad{}\Longrightarrow\quad{} p_{n+h_j-h_i}>0 .
 ```
 
 The active shifts average to zero with weights $|U_{ji}|^2/d$. If the gate changes energy, they include both signs. Hence whenever the initial battery lies on an integer ladder $0,\ldots,L$ and all the system gaps are integers, the successful residual charges also lie on that ladder, even with this auxiliary. If the gate conserves energy, every active shift vanishes and the support implication applies directly.

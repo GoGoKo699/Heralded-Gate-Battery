@@ -11,9 +11,9 @@ python3 verification/verify.py
 | --- | --- |
 | Qubit bit flip, ladder widths 0 through 12 | Enumerates all feasible residual support sets using exact rational arithmetic. Compares the maximum support ratio with the parity-chain formula and checks the Gram matrices for its attaining profiles. |
 | Qubit rotations, ladder width 2 | Constructs the optimal profiles for four rotation angles and checks the two sector witnesses that certify the upper bound on success. |
-| Qutrit Fourier gate, ladder width 4 | Checks that the center is the only allowed residual energy at the smallest feasible width. Verifies the optimum \(3/(1+2\sqrt{2})^2\) by combining two outer-sector witnesses and checks the symmetric attaining profile in all three active sectors. |
-| Qutrit Fourier gate on an integer ladder | Checks every Gram matrix of each ramped construction and compares the attained failure with the finite converse. The reference coefficient is \(2\sqrt{2}\). |
-| Qutrit Fourier gate on a rank-two spectrum | Uses integer-pair charge labels for the distinct energies \(a+\sqrt{2}b\). Checks every relevant sector of boxes with sides 3, 5, and 12 and verifies the interior count \((M-2)^2\) for side \(M\). |
+| Qutrit Fourier gate, ladder width 4 | Checks that the center is the only allowed residual energy at the smallest feasible width. Verifies the optimum $`3/(1+2\sqrt{2})^2`$ by combining two outer-sector witnesses and checks the symmetric attaining profile in all three active sectors. |
+| Qutrit Fourier gate on an integer ladder | Checks every Gram matrix of each ramped construction and compares the attained failure with the finite converse. The reference coefficient is $`2\sqrt{2}`$. |
+| Qutrit Fourier gate on a rank-two spectrum | Uses integer-pair charge labels for the distinct energies $`a+\sqrt{2}b`$. Checks every relevant sector of boxes with sides 3, 5, and 12 and verifies the interior count $`(M-2)^2`$ for side $`M`$. |
 
 The script uses selected bit-flip, rotation, ladder and rank-two instances to assemble each success contraction and its full unitary dilation on a two-dimensional degenerate flag. It checks energy conservation and unitarity on the full joint space. It also applies the dilation to half of a maximally entangled pair, verifies the accepted state against the intended gate tensored with the residual battery state, and checks that the accepted Choi matrix has the required success weight. The failure branch is checked for its input-independent total probability.
 

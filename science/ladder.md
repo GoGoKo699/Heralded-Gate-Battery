@@ -56,7 +56,7 @@ Choose an integer $`m`$ growing with $`L`$ such that $`m/L\to0`$, for example $`
 
 ```math
 \widetilde q_n
-=\max\left\{0,\min\left(1,\frac{n-k}{m},\frac{L-k-n}{m}\right)\right\},\qquad
+=\max\left\{0,\min\left(1,\frac{n-k}{m},\frac{L-k-n}{m}\right)\right\},\qquad{}
 \widetilde p_n=\widetilde q_n+e_n.
 ```
 
@@ -75,8 +75,8 @@ Each diagonal correction $`e_{T-h_i}`$ is at least the largest eigenvalue of $`c
 The sector inequalities are homogeneous. Divide both arrays by $`Z=\sum_n\widetilde p_n`$ to get an initial distribution and an admissible outgoing array. Each ramp contains $`m+O(k)`$ lattice points. The corners occupy $`O(k)`$ points and their corrections total $`O(k^2/m)`$. Consequently
 
 ```math
-\sum_n e_n=\Delta_A+O(k^2/m),\qquad
-Z=L+O(m+k),\qquad
+\sum_n e_n=\Delta_A+O(k^2/m),\qquad{}
+Z=L+O(m+k),\qquad{}
 1-s=\frac{\sum_n e_n}{Z}.
 ```
 
@@ -109,7 +109,7 @@ Let $`H=\mathrm{diag}(0,1,2)`$ and $`U=F_3`$, the discrete Fourier transform. Th
 
 ```math
 \frac{s}{3}\left(\frac1{p_t}+\frac1{p_{t+1}}+\frac1{p_{t+2}}\right)\le1,
-\qquad t=0,1,2.
+\qquad{} t=0,1,2.
 ```
 
 For fixed $`p_2=c`$, the largest triple sum is at least the average of the two outer triple sums, which is at least $`1/c+8/(1-c)`$. Taking the four outer probabilities equal attains the bound in all three sectors. Minimizing over $`c`$ gives $`c=1/(1+\sqrt8)`$ and

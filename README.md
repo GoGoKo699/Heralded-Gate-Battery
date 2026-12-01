@@ -9,7 +9,7 @@ An energy-conserving processor can attach a success flag to an otherwise energy-
 Let $r_U$ be the rational rank of the energy shifts used by the fixed gate $U$, and let $\varepsilon$ be the allowed failure probability. For arbitrary finite mixed batteries, the least dimension and the least relative entropy of energy coherence obey
 
 ```math
-D_{\min}(\varepsilon)=\Theta_{H,U}(\varepsilon^{-r_U}),\qquad
+D_{\min}(\varepsilon)=\Theta_{H,U}(\varepsilon^{-r_U}),\qquad{}
 C_{\min}(\varepsilon)=r_U\log_2(1/\varepsilon)+O_{H,U}(1).
 ```
 
