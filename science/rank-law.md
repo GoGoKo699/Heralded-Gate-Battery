@@ -111,10 +111,10 @@ Purity inside each projected sector gives $`S(\Delta_{H_B}\beta)=H(X\bar R)`$, a
 
 ## A logarithmic entropy bound from translation invariance
 
-Starting at $`X_0=X`$, add independent uniformly random binary digits $`b_{j,a}`$ through
+Starting at $`X_0=X`$, add independent uniformly random binary digits $`b_{j,a}`$ at each step $`0\le j\lt J`$.
 
 ```math
-X_{j+1}=X_j+2^j\sum_{a=1}^r b_{j,a}g_a,qquad 0\le j\lt J.
+X_{j+1}=X_j+2^j\sum_{a=1}^r b_{j,a}g_a.
 ```
 
 Let $`B_j`$ denote all $`r`$ digits at scale $`j`$. Earlier averaging commutes with translations and preserves the trace-norm translation bounds. The joint state on $`B_j X_{j+1}\bar R`$ is within trace distance $`\delta_j\le Kr\varepsilon 2^j/2`$ of the product of uniform $`B_j`$ with the unshifted state on $`X_j\bar R`$. This follows by averaging the trace-norm bounds for each digit value. Energy labels can be embedded into the union of the two finite label sets for this comparison.

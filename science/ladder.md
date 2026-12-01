@@ -13,9 +13,11 @@ The limit fixes $`H`$ and $`U`$ while increasing $`L`$. The coefficient depends 
 Let $`A=H-U^\dagger H U`$, with extreme eigenvalues $`\lambda_+`$ and $`\lambda_-`$ and corresponding unit eigenvectors $`v_+`$ and $`v_-`$. Put
 
 ```math
-b_\pm=\langle Uv_\pm|H|Uv_\pm\rangle,qquad
-a_\pm=\langle v_\pm|H|v_\pm\rangle,qquad
-\Delta_A=\lambda_+-\lambda_-.
+\begin{aligned}
+b_\pm &= \langle Uv_\pm|H|Uv_\pm\rangle,\\
+a_\pm &= \langle v_\pm|H|v_\pm\rangle,\\
+\Delta_A &= \lambda_+-\lambda_-.
+\end{aligned}
 ```
 
 Because $`A`$ is traceless, $`\lambda_-\le0\le\lambda_+`$. For $`[H,U]=0`$ the gate is directly available, so consider $`\Delta_A>0`$ below.
@@ -91,8 +93,10 @@ For a nonzero $`U_{ji}`$ the sector inequality on input label $`i`$ implies $`p_
 Let $`H=\mathrm{diag}(0,1)`$ and $`b=|U_{01}|^2>0`$, with $`a=1-b`$. Both shifts $`+1`$ and $`-1`$ are active. For $`L<2`$ success is zero, while for $`L=2`$ only $`q_1=s`$ can be nonzero. The two relevant sector tests are rank-one inequalities and become
 
 ```math
-s(a/p_1+b/p_0)\le1,qquad
-s(a/p_1+b/p_2)\le1.
+\begin{aligned}
+s(a/p_1+b/p_0)&\le1,\\
+s(a/p_1+b/p_2)&\le1.
+\end{aligned}
 ```
 
 At the optimum one may take $`p_0=p_2`$ by reflection and averaging, or by minimizing the larger of $`1/p_0`$ and $`1/p_2`$ at fixed $`p_0+p_2`$. Cauchy–Schwarz then gives
