@@ -57,7 +57,7 @@ The [ladder proof](ladder.md) gives a finite lower bound and an attaining ramp c
 
 ## What exact acceptance changes
 
-Deterministic approximate controllers can attain worst-case infidelity or half-diamond error of order $D^{-2/r_U}$ at battery dimension $D$ for fixed $H,U$. Exact acceptance enforces agreement of the outgoing battery vector across all input amplitudes. It imposes an order-$\varepsilon$ translation bound on the initial battery. This accounts for the doubled dimension exponent when the same numerical tolerance is used for flagged failure. The tolerance represents a different operational event in each task. [Prior work and the quantitative comparison](related-work.md)
+Deterministic approximate controllers can attain worst-case infidelity or half-diamond error of order $D^{-2/r_U}$ at battery dimension $D$ for fixed $H,U$. Exact acceptance enforces agreement of the outgoing battery vector across all input amplitudes. It imposes a translation bound of order $\varepsilon$ on the initial battery. This accounts for the doubled dimension exponent when the same numerical tolerance is used for flagged failure. The tolerance represents a different operational event in each task. [Prior work and the quantitative comparison](../references/RELATED_WORK.md)
 
 The constants may depend on both the fixed spectrum and the fixed gate, including its nonzero entries. The statements do not give uniform crossovers when gaps approach rational relations or gate entries tend to zero. They charge initial battery resources and distinguish exactness conditional on success from recovery after failure or reuse of a spent battery.
 

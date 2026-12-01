@@ -37,6 +37,8 @@ q_n>0\ \text{and}\ U_{ji}\ne0
 
 The active shifts average to zero with weights $|U_{ji}|^2/d$. If the gate changes energy, they include both signs. Hence whenever the initial battery lies on an integer ladder $0,\ldots,L$ and all the system gaps are integers, the successful residual charges also lie on that ladder, even with this auxiliary. If the gate conserves energy, every active shift vanishes and the support implication applies directly.
 
+The resource lower bounds and the fixed ladder frontier also allow an invariant auxiliary initially independent of both the battery and the system. Decompose its initial state into definite-energy pure states. Since the overall accepted map has Choi rank one, every term with positive success is proportional to the same target, and some term succeeds with probability at least the average. The same battery is supplied to that definite-energy experiment. A resource initially correlated with the battery belongs to the charged input resource.
+
 ## Sufficiency and finite optimization
 
 On a prescribed finite battery spectrum with no additional energy-carrying output, take $p,q$ supported there. Suppose $p,q\ge0$, $\sum_n p_n=1$, and $M_T\succeq0$ for every $T$. Use a pure battery with amplitudes $\sqrt{p_n}$. Its sector contraction acts on the occupied input columns as

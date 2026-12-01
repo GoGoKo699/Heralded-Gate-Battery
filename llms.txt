@@ -1,0 +1,36 @@
+# Heralded Gate Battery
+
+This project studies the minimum initial battery resources for implementing a fixed
+unitary under additive energy conservation when the accepted operation must apply
+the unitary exactly, including on a system entangled with an external reference.
+
+## Scientific entry points
+
+- [README.md](README.md): question, results, learning route, and reproduction.
+- [science/model.md](science/model.md): assumptions, resource definitions,
+  exact-success requirement, and theorem statements.
+- [science/sector-filter.md](science/sector-filter.md): necessity and sufficiency
+  of the energy-sector Gram inequalities and realization of a neutral flag.
+- [science/rank-law.md](science/rank-law.md): battery dimension, pure and mixed
+  energy coherence, and the rational rank of active energy shifts.
+- [science/ladder.md](science/ladder.md): spectral-diameter constant on a fixed
+  integer ladder and the bit-flip and Fourier examples.
+- [references/RELATED_WORK.md](references/RELATED_WORK.md): inherited methods and
+  comparison with deterministic approximation.
+- [verification/README.md](verification/README.md): finite checks and reproduction.
+
+## Learning
+
+- [learning/TUTORIAL.md](learning/TUTORIAL.md): a complete heralded bit flip.
+- [learning/WATROUS_BRIDGE.md](learning/WATROUS_BRIDGE.md): the single educational
+  anchor, its relevant sections, and its connection to the gate model.
+- [learning/MILESTONES.md](learning/MILESTONES.md): M01–M30, with 11 background
+  milestones and 19 narrative milestones.
+
+For the construction, read the model, the sector filter, then the tutorial.
+For the converse, start from the positive sector defect and follow the
+translation argument in the rank law or the two extremal inputs in the ladder
+proof. When comparing resources, distinguish the initial battery dimension from
+the width of a prescribed ladder and keep the success probability in the exact
+accepted map. The deterministic approximation guarantees in the related work
+measure a different task.
