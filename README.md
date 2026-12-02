@@ -21,6 +21,9 @@ The dimension exponent and logarithmic coherence coefficient are twice those of 
 | Arbitrary finite battery | Matching dimension and coherence rank laws | [Rank law](science/rank-law.md) |
 | Ladder of levels from zero through $L$ | Leading scaled failure is the spectral diameter of the gate's energy-change operator | [Integer ladder](science/ladder.md) |
 | Bit flip, qubit rotation and qutrit Fourier gate | Exact finite-width benchmarks and explicit attaining profiles | [Finite examples](science/ladder.md#exact-finite-benchmarks) |
+| Qubit bit flip with one flagged instrument | Sharp tradeoff between heralding failure and half-diamond error at 5, 7 and 9 battery levels, and the asymptotic parity window | [Qubit bit-flip tradeoff](science/qubit-x-tradeoff.md) |
+
+The bit-flip tradeoff combines this project's exact sector filter with the coherent-shift error analysis from Quantum-Control-Coherence. Achieving flag-discarded error of order inverse ladder size squared forces the failure probability of the same instrument to stay bounded away from zero. [Quantum-Control-Coherence](https://github.com/GoGoKo699/Quantum-Control-Coherence) · [Deterministic-error consequence](https://github.com/GoGoKo699/Quantum-Control-Coherence/blob/main/science/flagged-x-error.md)
 
 ## Construct the filter
 
@@ -33,7 +36,7 @@ The proof charges initial battery dimension, energy coherence and, in the ladder
 ## Learn and reproduce
 
 - Start with [Watrous's *The Theory of Quantum Information* and the bridge](learning/WATROUS_BRIDGE.md), then work through [the bit-flip tutorial](learning/TUTORIAL.md) and the [30 milestones](learning/MILESTONES.md).
-- Run the [NumPy verification](verification/README.md) to reproduce finite optima, sector positivity and selected flagged channels acting on reference-entangled inputs.
+- Run the [verification scripts](verification/README.md) to reproduce finite optima, sector positivity, and the accepted and flag-discarded channels on reference-entangled inputs.
 - Use the [reading guide](llms.txt) to locate the exact statements, proofs and assumptions.
 
 ## Purpose
