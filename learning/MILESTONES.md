@@ -192,13 +192,13 @@ The [Watrous bridge](WATROUS_BRIDGE.md) gives the verified source and the releva
 
 **Central question.** Can a small battery flip an unknown, possibly entangled qubit exactly?
 
-**Understanding target.** Track the four accepted transitions on the ladder of width four, compute success probability two-thirds and check that the residual battery is input independent.
+**Understanding target.** Track the four accepted transitions on the ladder of width four, compute success probability two-thirds and check that the residual battery is input independent. Then identify the two battery routes that can still contribute correct flips on failure.
 
 **Prerequisites.** M06–M08, M12–M15.
 
 **Conceptual connection.** The two opposite shifts meet in the same output battery state so the mechanism preserves superpositions.
 
-**Source.** [Worked bit flip](TUTORIAL.md).
+**Source.** [Worked bit flip](TUTORIAL.md) and [accepted and failure sectors](../science/qubit-x-tradeoff.md#1-exact-reduction-and-a-physical-instrument).
 
 ### M17 Translation constraints for permutations
 
@@ -348,13 +348,13 @@ The [Watrous bridge](WATROUS_BRIDGE.md) gives the verified source and the releva
 
 **Central question.** What does the result change relative to deterministic gates, and what can a verifier establish?
 
-**Understanding target.** Distinguish heralded failure from deterministic channel error and interpret the bit-flip, rank-two box and Fourier ladder checks as checks of specific constructions or formulas.
+**Understanding target.** Compute the Bell-test lower bound for the flag-discarded bit flip and explain why the Pauli construction attains it. Read the bit-flip, rank-two box and Fourier ladder checks as tests of specific constructions and certificates.
 
 **Prerequisites.** M16–M17, M22, M25, M27–M28.
 
-**Conceptual connection.** The difference in resource exponents concerns two operational tasks. Numerical feasibility supports examples while the proofs handle the general model.
+**Conceptual connection.** Choi rank controls the accepted gate. The diamond norm controls the flag-discarded gate. The bit-flip tradeoff constrains both guarantees on the same instrument, and supporting inequalities certify the sampled finite profiles.
 
-**Source.** [Related work](../references/RELATED_WORK.md) and [finite checks](../verification/README.md).
+**Source.** [Watrous bridge](WATROUS_BRIDGE.md#compare-accepted-and-flag-discarded-channels), [joint bit-flip frontier](../science/qubit-x-tradeoff.md), [related work](../references/RELATED_WORK.md) and [finite checks](../verification/README.md).
 
 ### M30 The complete gate resource account
 

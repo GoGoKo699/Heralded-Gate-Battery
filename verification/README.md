@@ -5,6 +5,8 @@ From the repository root, run the verifier with Python 3 and NumPy.
 ```bash
 python3 -m pip install numpy
 python3 verification/verify.py
+python3 verification/verify_finite_frontier.py
+python3 verification/verify_instrument.py --trials 30
 ```
 
 | Case | Check |
@@ -18,3 +20,15 @@ python3 verification/verify.py
 The script uses selected bit-flip, rotation, ladder and rank-two instances to assemble each success contraction and its full unitary dilation on a two-dimensional degenerate flag. It checks energy conservation and unitarity on the full joint space. It also applies the dilation to half of a maximally entangled pair, verifies the accepted state against the intended gate tensored with the residual battery state, and checks that the accepted Choi matrix has the required success weight. The failure branch is checked for its input-independent total probability.
 
 The subset enumeration uses exact fractions. The Gram matrices, Choi matrices and unitary dilations use floating-point arithmetic. The large-width examples illustrate convergence of the proved bounds.
+
+## Joint bit-flip frontier
+
+The frontier verifier constructs the parity profiles for batteries of 5, 7 and
+9 levels, checks their feasibility, and compares the objective against the
+supporting coefficients for both parity paths. The instrument verifier
+independently forms the conserving unitary with a two-state flag. It checks
+the accepted Choi operator and the Pauli probabilities of the flag-discarded
+channel after composing with the ideal bit flip. It also compares the attained
+half-diamond error against the frontier at 219 failure values. The exact proof
+supplies the claims on all failure values, including the smooth segments and
+the parity window. [Qubit bit-flip tradeoff](../science/qubit-x-tradeoff.md)

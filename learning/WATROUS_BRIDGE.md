@@ -49,6 +49,22 @@ a contraction. The [sector-filter proof](../science/sector-filter.md) derives
 that condition and shows how feasible contractions combine into one
 energy-preserving instrument.
 
+## Compare accepted and flag-discarded channels
+
+For the [qubit bit-flip tradeoff](../science/qubit-x-tradeoff.md), keep the
+success probability in the exact accepted map and add the failure map to
+obtain the flag-discarded channel. Use the Choi representation from
+Sections 2.2.2–2.2.3 and trace-norm state discrimination from Section 3.1.1
+to test the discarded channel on a Bell pair. The overlap with the target
+Bell vector bounds the half-diamond error from below.
+
+The sector construction saturates that bound. Prepare one battery coherent
+within each parity and use the same two-state flag for both parities.
+Correct flips and boundary misses then have different battery parities, and
+the error channel is a mixture of Pauli conjugations. The Bell outputs
+distinguish those conjugations, while the diamond norm triangle inequality
+gives the matching upper bound. [Watrous, Chapter 2](https://cs.uwaterloo.ca/~watrous/TQI/TQI.2.pdf) · [Watrous, Chapter 3](https://cs.uwaterloo.ca/~watrous/TQI/TQI.3.pdf)
+
 ## Translate the coherence measure
 
 Let $`\Delta_B`$ remove off-diagonal blocks between distinct battery

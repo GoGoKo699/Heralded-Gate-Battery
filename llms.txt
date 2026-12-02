@@ -15,6 +15,9 @@ the unitary exactly, including on a system entangled with an external reference.
   energy coherence, and the rational rank of active energy shifts.
 - [science/ladder.md](science/ladder.md): spectral-diameter constant on a fixed
   integer ladder and the bit-flip and Fourier examples.
+- [science/qubit-x-tradeoff.md](science/qubit-x-tradeoff.md): one instrument
+  with exact success and optimal flag-discarded half-diamond error, including
+  finite parity profiles, certificates, and the critical failure window.
 - [references/RELATED_WORK.md](references/RELATED_WORK.md): inherited methods and
   comparison with deterministic approximation.
 - [verification/README.md](verification/README.md): finite checks and reproduction.
@@ -32,5 +35,5 @@ For the converse, start from the positive sector defect and follow the
 translation argument in the rank law or the two extremal inputs in the ladder
 proof. When comparing resources, distinguish the initial battery dimension from
 the width of a prescribed ladder and keep the success probability in the exact
-accepted map. The deterministic approximation guarantees in the related work
-measure a different task.
+accepted map. The bit-flip tradeoff measures both exact-success failure and
+unconditional error on the same battery and instrument.

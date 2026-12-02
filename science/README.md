@@ -8,5 +8,6 @@ An exact success flag must certify a gate on arbitrary input, including an input
 | [Energy-sector filter](sector-filter.md) | Exact finite optimization, converse, and construction of a unitary with a neutral flag |
 | [Dimension and coherence](rank-law.md) | Matching asymptotic dependence on active rational rank, including arbitrary mixed batteries |
 | [Integer ladder](ladder.md) | Sharp coefficient from total-energy cuts, an attaining profile, and three finite benchmarks |
+| [Qubit bit-flip tradeoff](qubit-x-tradeoff.md) | Joint optimization of exact-success failure and flag-discarded diamond error, sharp finite frontiers, a conserving dilation and the asymptotic parity window |
 
 Read the [attribution and comparisons](../references/RELATED_WORK.md) for the relation to deterministic approximate control. The [learning bridge](../learning/WATROUS_BRIDGE.md) covers the required channel methods, and the [verifier](../verification/README.md) reproduces finite examples.
