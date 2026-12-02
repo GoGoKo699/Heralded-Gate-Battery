@@ -12,12 +12,11 @@ This coefficient is parity independent. At exactly $`f=2/L`$, the error is $`3/(
 
 ## 1. Exact reduction and a physical instrument
 
-Use $`p_j`$ for initial battery probabilities, and $`q_j`$ for the unnormalized battery energy probabilities on success. Outside $`0,\ldots,L-1`$ all probabilities vanish. The constraints are
+Use $`p_j`$ for initial battery probabilities, and $`q_j`$ for the unnormalized battery energy probabilities on success. Outside $`0,\ldots,L-1`$ all probabilities vanish. The sector constraints (1) are
 
 ```math
 \sum_j p_j=1,\quad \sum_j q_j=1-f,\quad
 0\le q_j\le\min(p_{j-1},p_{j+1}),\qquad p_j\ge0.
-\tag{1}
 ```
 
 In particular $`q_0=q_{L-1}=0`$. For any such profile put $`B=p_0+p_{L-1}`$ and
@@ -26,11 +25,10 @@ In particular $`q_0=q_{L-1}=0`$. For any such profile put $`B=p_0+p_{L-1}`$ and
 C=\sum_{j=0}^{L-1}\sqrt{(p_{j-1}-q_j)(p_{j+1}-q_j)}.
 ```
 
-Then the sharp optimization is
+Then the sharp optimization (2) is
 
 ```math
 \delta_L(f)=\min_{(1)}\left[\frac f2+\frac B4-\frac C2\right].
-\tag{2}
 ```
 
 **Converse.** Purify a mixed battery with an untouched register. Exact success has Choi rank one whenever $`f<1`$, so the full success vector factors as $`X|\psi\rangle\otimes|\eta\rangle`$ with the same $`\eta`$ for every input. The success weight $`q_j`$ at output battery energy $`j`$ must fit in both incoming routes, with populations $`p_{j-1}`$ and $`p_{j+1}`$. For the failure branch let $`F_0(j),F_1(j)`$ be the correct-flip amplitudes at energy $`j`$ on the two basis inputs, including all discarded degrees of freedom. Their squared norms are at most $`p_{j+1}-q_j`$ and $`p_{j-1}-q_j`$. The missing boundary flip weights are $`p_0`$ and $`p_{L-1}`$. On a normalized Bell input the failure contribution to fidelity against the pure target is $`\frac14\sum_j\|F_0(j)+F_1(j)\|^2\le(2f-B+2C)/4`$. The success contributes $`1-f`$, and the projection onto the target Bell state gives (2) as a lower bound. The same proof applies at $`f=1`$ with $`\eta=0`$.
@@ -45,7 +43,7 @@ Then the sharp optimization is
 
 For each interior total energy the sector has two columns. For either input column with battery level $`k`$, send it to its flipped qubit and shifted battery level $`j=k\pm1`$, with flag amplitudes $`\sqrt{q_j/p_k}`$ for success and $`\sqrt{1-q_j/p_k}`$ for failure. Assign any complementary amplitudes to an unoccupied column consistent with (1). The two columns in a sector have distinct flipped targets. At the two singleton sectors leave the input in place and flag failure. This defines an isometry on the initial flag subspace and extends to a unitary separately in every total-energy sector. It uses only the battery and the two-state flag.
 
-The two flip routes from each occupied input parity produce the same successful battery vector. The following calculation assumes $`L\ge 2`$. Wrong boundary outputs retain input parity, whereas correct flips reverse it. The mixture of the two input parities removes wrong-to-correct cross terms after tracing the battery. For $`L\ge2`$ the two wrong boundary outputs also have distinct battery energies. The channel obtained by composing the unconditional map with the ideal $`X`$ is Pauli with probabilities
+The two flip routes from each occupied input parity produce the same successful battery vector. Wrong boundary outputs retain input parity, whereas correct flips reverse it. The mixture of the two input parities removes wrong-to-correct cross terms after tracing the battery. For $`L\ge2`$ the two wrong boundary outputs also have distinct battery energies. The channel obtained by composing the unconditional map with the ideal $`X`$ is Pauli with probabilities
 
 ```math
 P_X=P_Y=B/4,\qquad P_Z=(f-B/2-C)/2,\qquad P_I=1-P_X-P_Y-P_Z.
@@ -78,16 +76,15 @@ Use a support slope $`\lambda\ge0`$ for $`D+\lambda f`$. Put $`R\ge1`$ with $`R+
 
 ```math
 (\sqrt{x-q}-\sqrt{y-q})^2-\lambda q
-\ \ge\ (1-t)x+(1-t^{-1})y\qquad (t\ge R\text{ or }0<t\le R^{-1}).
+\ \ge\ (1-t)x+(1-t^{-1})y\qquad (t\ge R\text{ or }0\lt t\le R^{-1}).
 ```
 
 On a rising edge with $`q=0`$, choose $`t=\sqrt{y/x}\ge R`$, attaining equality. Reverse coefficients on a falling edge. On a flat edge with $`q=x=y`$, any two coefficients summing to $`-\lambda`$ and each in $`[1-R,1-R^{-1}]`$ give equality and a valid bound by convexly combining $`t=R`$ and $`t=R^{-1}`$. If every site's total coefficient, including its endpoint penalty, is $`\mu`$, the normalized path has sharp support $`\lambda+\mu`$. Non-normalized paths contribute proportionally to their mass. The smaller of the two normalized sharp supports is therefore the full sharp support.
 
-For a uniform path, $`\mu=[2b-(n-1)\lambda]/n`$. The coefficient on the left site of edge $`i=1,\ldots,n-1`$ is $`i\mu+(i-1)\lambda-b`$, with right coefficient $`-\lambda`$ minus that value. This fits the allowed interval exactly when $`R^2-(n-2)(b-1)R-(n-1)\ge0`$. For a profile $`P_{n,b}(t)`$, set $`\mu=1+b-t`$ and choose $`t`$ by
+For a uniform path, $`\mu=[2b-(n-1)\lambda]/n`$. The coefficient on the left site of edge $`i=1,\ldots,n-1`$ is $`i\mu+(i-1)\lambda-b`$, with right coefficient $`-\lambda`$ minus that value. This fits the allowed interval exactly when $`R^2-(n-2)(b-1)R-(n-1)\ge0`$. For a profile $`P_{n,b}(t)`$, set $`\mu=1+b-t`$ and choose $`t`$ by the balance equation (3)
 
 ```math
 (n-2)\mu=2(1-t^{-1})-(n-3)\lambda .
-\tag{3}
 ```
 
 This balances the endpoint and central coefficients. The certificate ranges for the paths used here are as follows. At each boundary both adjacent certificates are valid.
@@ -107,23 +104,21 @@ For $`L=5`$ the two optimal supports cross at $`\lambda=2`$. For $`L=7`$ they cr
 
 ## 4. Fixed scaled failure and the parity window
 
-Include two edges from the ends of each parity path to ghost probabilities zero, with $`q=0`$ on those edges. For an edge with probabilities $`x,y`$ set $`a=(x+y)/2-q`$ and $`d=|x-y|/2`$. Now $`\sum a=f`$, $`C=\sum\sqrt{a^2-d^2}`$, and $`\sum d\ge H_0+H_1`$, the sum of the two path maxima. With $`M=\lceil L/2\rceil`$, normalization implies $`H_0+H_1\ge 1/M`$. Cauchy–Schwarz applied to the square roots of $`a-d`$ and $`a+d`$ gives
+Include two edges from the ends of each parity path to ghost probabilities zero, with $`q=0`$ on those edges. For an edge with probabilities $`x,y`$ set $`a=(x+y)/2-q`$ and $`d=|x-y|/2`$. Now $`\sum a=f`$, $`C=\sum\sqrt{a^2-d^2}`$, and $`\sum d\ge H_0+H_1`$, the sum of the two path maxima. With $`M=\lceil L/2\rceil`$, normalization implies $`H_0+H_1\ge 1/M`$. Cauchy–Schwarz applied to the square roots of $`a-d`$ and $`a+d`$ gives the overlap bound (4)
 
 ```math
 C\le\sqrt{f^2-(H_0+H_1)^2}\le\sqrt{f^2-M^{-2}} .
-\tag{4}
 ```
 
 Thus $`f\ge1/M`$, with equality attained on a uniform path of length $`M`$. At fixed $`c>2`$, (4) yields the stated leading lower bound. For a matching upper bound use a longest path with a flat plateau of height $`H`$ and two geometric tapers of $`w=\lfloor\sqrt M\rfloor`$ sites. Choose a fixed ratio $`r>1`$ between neighboring taper probabilities and normalize. The endpoint weight is $`e=Hr^{-w}`$ and $`H\sim2/L`$. On the physical path edges use $`a=k d`$, where $`k=(f-e)/(H-e)\to c/2`$. Choose $`r`$ close enough to 1 that $`(r+1)/(r-1)>k`$ for large $`L`$. On equal-height edges this means $`q=x=y`$, and on taper edges the ratio bound ensures $`k d\le(x+y)/2`$, hence $`q\ge0`$. Because $`k\ge1`$ it also ensures $`q\le\min(x,y)`$. The ghost edges supply total residual mass $`e`$. The exact overlap is $`\sqrt{(f-e)^2-(H-e)^2}`$, and $`B=o(L^{-1})`$. For even $`L`$ reflect and mix across the two parities, preserving the objective. This yields the matching coefficient.
 
-As $`Lf\to2`$ along feasible sequences, the overlap in (4) is $`o(L^{-1})`$. In this regime the endpoint mass is decisive. For $`L\ge 2`$, the least possible $`B`$ at any feasible $`f`$ is
+As $`Lf\to2`$ along feasible sequences, the overlap in (4) is $`o(L^{-1})`$. In this regime the endpoint mass is decisive. For $`L\ge 2`$, the least possible $`B`$ at any feasible $`f`$ is the endpoint bound (5)
 
 ```math
 B_{\min}(f)=\begin{cases}
 2[1-(M-1)f]_+, & L=2M-1,\\
 [1-(M-1)f]_+, & L=2M.
 \end{cases}
-\tag{5}
 ```
 
 For odd $`L`$, only the long chain has physical endpoints. Normalization gives $`H_{\rm long}\ge1-(M-1)f`$ and $`1\le (M-2)H_{\rm long}+(M-1)H_{\rm short}+B`$, implying the first bound. For even $`L`$, each chain has one physical endpoint, so $`1\le(M-1)(H_0+H_1)+B`$. To attain the odd formula up to $`f=1/(M-1)`$, use uniform heights $`1-(M-1)f`$ and $`Mf-1`$ on long and short chains. For the even formula, use one chain with $`M-1`$ sites at height $`f`$ and the physical endpoint at $`1-(M-1)f`$, then reflect and mix. Use the minimum of the two adjacent probabilities for every interior edge's $`q`$. For higher $`f`$, a uniform path avoiding physical boundaries followed by thinning its $`q`$ gives $`B=0`$. Equations (2), (4), and (5) imply
