@@ -32,3 +32,7 @@ channel after composing with the ideal bit flip. It also compares the attained
 half-diamond error against the frontier at 219 failure values. The exact proof
 supplies the claims on all failure values, including the smooth segments and
 the parity window. [Qubit bit-flip tradeoff](../science/qubit-x-tradeoff.md)
+
+## One battery for parallel gates
+
+From the repository root run `python3 verification/check_extension.py`. The [script](check_extension.py) checks finite instances of the [argument](../science/extension.md). Its assertions do not certify the general theorem.

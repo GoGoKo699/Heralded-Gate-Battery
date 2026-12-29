@@ -4,6 +4,12 @@
 
 An energy-conserving processor can attach a success flag to an otherwise energy-changing gate. On success the implemented channel is exactly $U(\cdot)U^\dagger$, including on inputs entangled with a reference. The battery is a supplied resource that may be consumed. The flag is energy-degenerate.
 
+## One battery for parallel gates
+
+For a fixed gate of energy-shift rank r, [joint implementation](science/extension.md) of n copies with exact heralded success and small failure ε costs Θ((n/ε)ʳ) battery levels. The constants are uniform in the number of copies, including for mixed batteries.
+
+[Worked exercise](learning/MILESTONES.md) · [Finite check](verification/check_extension.py)
+
 ## Results
 
 Let $r_U$ be the rational rank of the energy shifts used by the fixed gate $U$, and let $\varepsilon$ be the allowed failure probability. For arbitrary finite mixed batteries, the least dimension and the least relative entropy of energy coherence obey

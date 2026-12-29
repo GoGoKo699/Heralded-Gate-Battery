@@ -37,3 +37,10 @@ proof. When comparing resources, distinguish the initial battery dimension from
 the width of a prescribed ladder and keep the success probability in the exact
 accepted map. The bit-flip tradeoff measures both exact-success failure and
 unconditional error on the same battery and instrument.
+
+## One battery for parallel gates
+
+For a fixed gate of energy-shift rank r, [joint implementation](science/extension.md) of n copies with exact heralded success and small failure ε costs Θ((n/ε)ʳ) battery levels. The constants are uniform in the number of copies, including for mixed batteries.
+- Derivation and limits — science/extension.md
+- Worked exercise — learning/MILESTONES.md
+- Numerical checks — verification/check_extension.py
