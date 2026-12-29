@@ -367,3 +367,9 @@ The [Watrous bridge](WATROUS_BRIDGE.md) gives the verified source and the releva
 **Conceptual connection.** The model first determines what can be heralded exactly, the translation proof counts the required resources, and the fixed-width proof resolves the sharp constant under a more restrictive battery spectrum.
 
 **Source.** [Model and theorem statements](../science/model.md).
+
+## Apply the final milestone
+
+**Why keep a common bias?** For a flip with shifts ±1, mix a length-L forward walk over one uniformly chosen coin bias. A given count j has probability binom(L,j) times the integral of xʲ(1−x)^(L−j), exactly 1/(L+1). Drawing a new bias at each step instead leaves a fair binomial peak of order 1/√L. The constant-bias mixture spreads over the full ballistic scale.
+
+[Full derivation](../science/extension.md) · [Overview](../README.md)

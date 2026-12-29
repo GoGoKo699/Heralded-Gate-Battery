@@ -11,3 +11,7 @@ An exact success flag must certify a gate on arbitrary input, including an input
 | [Qubit bit-flip tradeoff](qubit-x-tradeoff.md) | Joint optimization of exact-success failure and flag-discarded diamond error, sharp finite frontiers, a conserving dilation and the asymptotic parity window |
 
 Read the [attribution and comparisons](../references/RELATED_WORK.md) for the relation to deterministic approximate control. The [learning bridge](../learning/WATROUS_BRIDGE.md) covers the required channel methods, and the [verifier](../verification/README.md) reproduces finite examples.
+
+## One battery for parallel gates
+
+For a fixed gate of energy-shift rank r, [joint implementation](extension.md) of n copies with exact heralded success and small failure ε costs Θ((n/ε)ʳ) battery levels. The constants are uniform in the number of copies, including for mixed batteries.
